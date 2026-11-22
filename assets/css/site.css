@@ -857,6 +857,63 @@ ul, ol { padding: 0; list-style: none; }
   font-size: 12.5px;
   line-height: 1.8;
 }
+/* 长标题（刻度之间） */
+.hero h1.hero-title--long {
+  font-size: clamp(38px, 4.5vw, 62px);
+  line-height: 1.14;
+  letter-spacing: -0.045em;
+}
+
+/* 首页 hero 下的网址 */
+.hero-url {
+  display: inline-block;
+  margin-top: 10px;
+  padding-bottom: 2px;
+  border-bottom: 1px solid var(--line);
+  font-family: var(--latin);
+  font-size: 12px;
+  letter-spacing: 0.06em;
+  color: var(--faint);
+  text-decoration: none;
+  transition: color 0.2s, border-color 0.2s;
+}
+.hero-url:hover { color: var(--brand); border-color: var(--brand); }
+
+/* 支持的设备 · 添加到桌面 */
+.device-steps {
+  margin-top: clamp(40px, 5vw, 56px);
+  padding-top: clamp(28px, 3.4vw, 40px);
+  border-top: 1px solid var(--line);
+}
+.device-steps h3 { font-size: clamp(20px, 2.4vw, 24px); letter-spacing: -0.03em; }
+.device-steps > p {
+  margin-top: 10px;
+  max-width: 660px;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.85;
+}
+.device-steps ol {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(18px, 3vw, 32px);
+  margin-top: 24px;
+}
+.device-steps li { padding-top: 16px; border-top: 2px solid var(--brand); }
+.device-steps b { display: block; font-size: 14.5px; letter-spacing: -0.01em; }
+.device-steps li span {
+  display: block;
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 12.5px;
+  line-height: 1.8;
+}
+
+.steps-title {
+  margin-top: clamp(48px, 6vw, 72px);
+  font-size: clamp(20px, 2.2vw, 24px);
+  letter-spacing: -0.03em;
+}
 /* ---------- 安静声明 ---------- */
 .quiet {
   padding: clamp(64px, 8vw, 110px) 0;
@@ -1075,10 +1132,9 @@ ul, ol { padding: 0; list-style: none; }
 .cta-inner {
   position: relative;
   overflow: hidden;
-  display: flex;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
-  justify-content: space-between;
-  flex-wrap: wrap;
   gap: 28px;
   padding: clamp(38px, 5.4vw, 68px);
   border-radius: var(--radius-xl);
@@ -1295,6 +1351,7 @@ body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492
 
   .res-grid { grid-template-columns: 1fr; }
   .device-grid { grid-template-columns: 1fr; }
+  .device-steps ol { grid-template-columns: 1fr; }
   .res-card .sheet-thumb { max-width: 420px; margin-inline: auto; }
 
   .answer-stage { grid-template-columns: 1fr; gap: 26px; max-width: 420px; }
@@ -1305,7 +1362,7 @@ body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492
   .big-stat .num { font-size: 88px; }
 
   .steps { grid-template-columns: 1fr; gap: 24px; }
-  .cta-inner { flex-direction: column; align-items: flex-start; }
+  .cta-inner { grid-template-columns: 1fr; align-items: start; }
   .cta-actions { width: 100%; }
   .cta-actions .btn { flex: 1 1 auto; }
 
