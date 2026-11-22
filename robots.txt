@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://speakerc.github.io/sitemap.xml
+Sitemap: https://zzlltt.xyz/sitemap.xml

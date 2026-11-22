@@ -4,8 +4,8 @@
 
 进入站点默认是「单词练习」，顶部导航条可以切到「刻度之间」。
 
-- 单词练习（站点根目录）：<https://speakerc.github.io/> → 应用在 <https://wordrill.zzlltt.xyz/>
-- 刻度之间：<https://speakerc.github.io/ybkc/> → 应用在 <https://ybkc.zzlltt.xyz/>
+- 单词练习（站点根目录）：<https://zzlltt.xyz/> → 应用在 <https://wordrill.zzlltt.xyz/>
+- 刻度之间：<https://zzlltt.xyz/ybkc/> → 应用在 <https://ybkc.zzlltt.xyz/>
 
 纯静态站点：原生 HTML / CSS / JS，没有构建步骤，没有运行时依赖，直接由 GitHub Pages 托管。
 
@@ -49,17 +49,15 @@ python -m http.server 8137
 仓库 Settings → Pages → Source 选 **Deploy from a branch**，分支 `main`、目录 `/ (root)`。
 推送到 `main` 后一两分钟即可访问。
 
-### 绑定自定义域名
+### 自定义域名
 
-目前站点在 `speakerc.github.io`。如果想用 `zzlltt.xyz` 作为主域名：
+站点已经绑定 `zzlltt.xyz`：
 
-1. 在 DNS 服务商给根域名 `zzlltt.xyz` 添加 A 记录：
-   `185.199.108.153`、`185.199.109.153`、`185.199.110.153`、`185.199.111.153`
-   （`www` 再加一条 CNAME 指向 `speakerc.github.io`）。
-2. 仓库根目录新增 `CNAME` 文件，内容为 `zzlltt.xyz`。
-3. Settings → Pages → Custom domain 填入 `zzlltt.xyz`，等证书签发后勾选 Enforce HTTPS。
+- DNS 根域名的 A 记录指向 GitHub Pages（`185.199.108.153` / `109` / `110` / `111`）。
+- 仓库根目录的 `CNAME` 内容为 `zzlltt.xyz`。
+- Pages 设置里已启用 Enforce HTTPS；`speakerc.github.io` 会 301 跳到 `zzlltt.xyz`。
 
-绑定之后站内相对链接不需要改；`404.html` 的绝对路径也依然有效。
+还想支持 `www.zzlltt.xyz` 的话，在 DNS 加一条 CNAME 指向 `speakerc.github.io` 即可。
 注意：`wordrill.zzlltt.xyz` 与 `ybkc.zzlltt.xyz` 目前分别指向两个应用仓库，不受这个站点影响。
 
 ## 内容维护
