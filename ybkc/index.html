@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>刻度之间 · 游标卡尺读数简笔画，一键导出 A4 PDF</title>
+  <meta name="description" content="刻度之间：选 0.1 / 0.05 / 0.02 mm 分度值和 1–60 题，生成白底极简的游标卡尺读数练习，每页 A4 排 20 题，可直接下载打印，也能打开答案版讲评。">
+  <meta name="theme-color" content="#f7f4ec">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <link rel="canonical" href="https://speakerc.github.io/ybkc/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="zzlltt">
+  <meta property="og:title" content="刻度之间 · 游标卡尺读数简笔画">
+  <meta property="og:description" content="选分度值、定题数，生成一页只有刻度的白底 A4 读数练习，直接下载 PDF。">
+  <meta property="og:url" content="https://speakerc.github.io/ybkc/">
+  <meta property="og:image" content="https://speakerc.github.io/assets/img/og-ybkc.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <script src="../assets/js/site.js" defer></script>
+</head>
+<body class="theme-ybkc">
+  <a class="skip" href="#main">跳到正文</a>
+
+  <header class="site-head" data-head>
+    <div class="wrap head-inner">
+      <a class="brand" href="../index.html" aria-label="zzlltt 首页">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="3" y="3" width="17" height="17" rx="5.5" fill="#3f5bd9"></rect>
+          <rect x="12" y="12" width="17" height="17" rx="5.5" fill="#a64a35" opacity=".92"></rect>
+        </svg>
+        <span class="brand-name">zzlltt<em>小工具</em></span>
+      </a>
+      <nav class="head-nav" aria-label="主导航">
+        <a href="../index.html">全部工具</a>
+        <a href="#features">功能</a>
+        <a href="#sheet">样张</a>
+        <a href="#how">怎么用</a>
+        <a class="head-gh" href="https://ybkc.zzlltt.xyz/" target="_blank" rel="noopener">
+          打开发布器
+          <svg viewBox="0 0 24 24" aria-hidden="true" style="fill:none;stroke:currentColor;stroke-width:1.9"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="subhero">
+      <div class="wrap subhero-grid">
+        <div class="subhero-copy">
+          <p class="eyebrow"><span class="mark-dot"></span>物理 · 读数练习生成器</p>
+          <h1>刻度之间</h1>
+          <span class="en-title">Vernier caliper, reduced to what matters.</span>
+          <p class="subhero-lede">
+            选分度值，定题数，生成一页只有刻度的白底 A4。每一题只截取读数附近的局部刻度，
+            题目之间互不重复；打印出来就是一张干干净净的读数练习纸。
+          </p>
+          <div class="subhero-actions">
+            <a class="btn btn-accent" href="https://ybkc.zzlltt.xyz/" target="_blank" rel="noopener">
+              打开发布器
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+            </a>
+            <a class="btn btn-ghost" href="../assets/files/caliper-sample-002mm-20.pdf" download>
+              下载示例 PDF
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"></path></svg>
+            </a>
+          </div>
+          <ul class="subhero-meta">
+            <li>0.1 / 0.05 / 0.02 mm</li>
+            <li>每页 20 题</li>
+            <li>200 dpi · 纯前端生成</li>
+          </ul>
+        </div>
+        <div class="subhero-media">
+          <div class="browser">
+            <div class="browser-bar">
+              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span class="browser-url">ybkc.zzlltt.xyz</span>
+              <span class="browser-live">online</span>
+            </div>
+            <div class="browser-shot">
+              <img src="../assets/img/caliper-app.png" alt="刻度之间：左侧设置分度值与题数，右侧实时预览 A4 练习纸" width="1440" height="1000">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="wrap">
+        <div class="stats">
+          <div class="stat"><b>3</b><span>种分度值：0.1 / 0.05 / 0.02 mm</span></div>
+          <div class="stat"><b>20</b><span>题一页，2 × 10 布局</span></div>
+          <div class="stat"><b>60</b><span>题上限，自动分页</span></div>
+          <div class="stat"><b>0</b><span>依赖、登录与上传</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="features" aria-labelledby="featuresTitle">
+      <div class="section-head-lite">
+        <p class="eyebrow">功能</p>
+        <h2 id="featuresTitle">把一张练习纸<br>做得刚刚好</h2>
+        <p>少画一笔，学生就少一分分心。这个工具只做一件事：把读数练习排好、印出来。</p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="1"></rect><path d="M7 8v3M11 8v3M15 8v3M19 8v3"></path></svg></span>
+          <h3>三种分度值</h3>
+          <p><b>0.1 mm</b>（10 分度 · 10 格 / 9 mm）、<b>0.05 mm</b>（20 分度 · 20 格 / 19 mm）、<b>0.02 mm</b>（50 分度 · 50 格 / 49 mm），覆盖高中物理最常练的三种卡尺。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="1"></rect><rect x="13" y="4" width="7" height="7" rx="1"></rect><rect x="4" y="13" width="7" height="7" rx="1"></rect><rect x="13" y="13" width="7" height="7" rx="1"></rect></svg></span>
+          <h3>1–60 题，自动分页</h3>
+          <p>每页固定 2 列 × 10 行。40 题出两页、60 题出三页，不用自己复制粘贴排页码。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="m8.5 12 2.5 2.5 4.5-5"></path></svg></span>
+          <h3>答案版</h3>
+          <p>一个开关，读数直接印在横线上。学生版和讲评版用的是同一组题，对答案时不用来回找。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h7"></path></svg></span>
+          <h3>只留必要的刻度</h3>
+          <p>不画整把卡尺、不画多余刻度，没有网格、底色和卡片边框。一页纸只有题号、刻度和一条读数线。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3v4M6 11v10"></path><path d="M3 7h6v4H3z"></path><path d="M18 3v10M18 17v4"></path><path d="M15 13h6v4h-6z"></path></svg></span>
+          <h3>局部且不重复</h3>
+          <p>每题只截取当前读数附近的一段主尺与游标尺，阅读负担小；同一页里的读数互不重复，避免照抄。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h7l5 5v13H6z"></path><path d="M13 3v5h5"></path><path d="M9 14h6M9 17h3"></path></svg></span>
+          <h3>纯前端生成 PDF</h3>
+          <p>页面先在浏览器里画成 200 dpi 的图，再拼成 A4 PDF。不上传、不排队、不装软件，也不依赖任何 CDN。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 7h8M8 11h2M12 11h2M16 11h.01M8 15h2M12 15h2M16 15h.01"></path></svg></span>
+          <h3>没有零误差</h3>
+          <p>读数规则只有一条：<b>主尺整数 + 对齐格数 × 分度值</b>。先把这个规则练熟，零误差留给实验课。</p>
+        </article>
+        <article class="feature">
+          <span class="feature-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 3 5 13h6l-1 8 8-11h-6l1-7Z"></path></svg></span>
+          <h3>打开就能用</h3>
+          <p>一个 HTML 加三段 JS，没有依赖。想完全离线，把仓库下载下来双击 <b>index.html</b> 也可以。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section wrap" id="sheet" aria-labelledby="sheetTitle">
+      <div class="split">
+        <div>
+          <div class="paper-stack">
+            <img src="../assets/img/caliper-sheet.png" alt="生成的 A4 练习纸样张：0.02 mm、20 题、白底线稿" loading="lazy">
+          </div>
+        </div>
+        <div class="split-copy">
+          <p class="eyebrow">样张</p>
+          <h3 id="sheetTitle">一页 A4，20 道题，只有刻度</h3>
+          <p>
+            练习纸是纯白的：没有底色、没有网格、没有装饰边框。每道题只保留读数必需的主尺与游标尺刻线，
+            不再画整把卡尺；题与题之间留够写字的地方。
+          </p>
+          <ul class="check-list">
+            <li>白底 A4 · 210 × 297 mm，2 × 10 布局</li>
+            <li>每题只截取读数附近的局部刻度</li>
+            <li>同一页内读数不重复，题目之间互不抄袭</li>
+            <li>200 dpi 页面图嵌入 PDF，打印出来依然清晰</li>
+            <li>不含零误差；读数规则只有「主尺 + 对齐格数 × 分度值」</li>
+          </ul>
+          <p style="margin-top:22px">
+            <a class="btn btn-sm btn-accent" href="../assets/files/caliper-sample-002mm-20.pdf" download>
+              下载这份样张 PDF
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"></path></svg>
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="how" aria-labelledby="howTitle">
+      <div class="section-head-lite">
+        <p class="eyebrow">怎么用</p>
+        <h2 id="howTitle">三步，出好一张练习纸</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="no">STEP 01</span>
+          <h3>选分度值</h3>
+          <p>0.1 mm 入门，0.05 mm 过渡，0.02 mm 练到熟。右侧预览会立刻跟着变。</p>
+        </div>
+        <div class="step">
+          <span class="no">STEP 02</span>
+          <h3>定题数与答案版</h3>
+          <p>1–60 题都可以，20 题刚好一页；要讲评就打开答案版，读数会印在横线上。</p>
+        </div>
+        <div class="step">
+          <span class="no">STEP 03</span>
+          <h3>下载 PDF</h3>
+          <p>点「下载 PDF」，浏览器直接保存当前的 A4 页面，打开就能打印。</p>
+        </div>
+      </div>
+
+      <div class="section-head-lite" style="margin-top:clamp(48px,7vw,76px)">
+        <p class="eyebrow">用在课上</p>
+        <h2>三种常见的用法</h2>
+      </div>
+      <div class="install-grid">
+        <article class="install-card">
+          <div class="os"><h3>课堂小测</h3><span>10 MIN</span></div>
+          <ol>
+            <li>0.1 mm，20 题，一页正好</li>
+            <li>上课发下去，当堂收</li>
+            <li>答案版留给自己</li>
+          </ol>
+        </article>
+        <article class="install-card">
+          <div class="os"><h3>课后作业</h3><span>40 题</span></div>
+          <ol>
+            <li>0.05 / 0.02 mm，40 题</li>
+            <li>自动排成两页</li>
+            <li>点「换一组」就是新题</li>
+          </ol>
+        </article>
+        <article class="install-card">
+          <div class="os"><h3>讲评</h3><span>投影</span></div>
+          <ol>
+            <li>打开答案版</li>
+            <li>同一组题，读数已印好</li>
+            <li>逐题对答案，不用重算</li>
+          </ol>
+        </article>
+      </div>
+
+      <div class="callout">
+        <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 8v4.5M12 16h.01"></path></svg></span>
+        <div>
+          <h3>读数规则</h3>
+          <p>主尺整数 + 对齐格数 × 分度值。比如 0.02 mm 的卡尺，游标第 23 格与主尺对齐，就是 23 × 0.02 = 0.46 mm，再加上主尺读数。工具不加入零误差。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" aria-labelledby="faqTitle">
+      <div class="section-head-lite">
+        <p class="eyebrow">常见问题</p>
+        <h2 id="faqTitle">FAQ</h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>需要安装什么吗？</summary>
+          <div class="answer">不需要。打开网页就能生成。想完全离线使用，也可以把仓库下载下来，双击 <code>index.html</code>，不依赖服务器。</div>
+        </details>
+        <details>
+          <summary>题目会重复吗？</summary>
+          <div class="answer">同一页内的读数不会重复。点「换一组」会重新生成整页读数，适合多印几个版本。</div>
+        </details>
+        <details>
+          <summary>为什么只有这三种分度值？</summary>
+          <div class="answer">这三种是高中物理最常考的游标卡尺。每一种都按实际格数绘制游标尺（10 / 20 / 50 格），读数与对格关系和真实卡尺一致。</div>
+        </details>
+        <details>
+          <summary>PDF 会上传到哪里吗？</summary>
+          <div class="answer">不会。页面和 PDF 都在浏览器里生成，不经过任何服务器；这个工具本身也没有后端。</div>
+        </details>
+        <details>
+          <summary>可以改尺寸、改题型吗？</summary>
+          <div class="answer">代码公开在 <a href="https://github.com/SpeakerC/vernier-caliper" target="_blank" rel="noopener">GitHub</a>，可以自己改。目前固定为 A4、每页 20 题、2 × 10 布局。仓库暂未声明开源许可，课堂教学使用没有问题；二次分发或商用前请先联系作者。</div>
+        </details>
+      </div>
+    </section>
+
+    <section class="wrap">
+      <div class="cta-band">
+        <div>
+          <p class="eyebrow"><span class="mark-dot"></span>现在开始</p>
+          <h2>下一节课的读数练习，<br>现在就能出</h2>
+          <p>选好分度值和题数，点一下下载。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-light" href="https://ybkc.zzlltt.xyz/" target="_blank" rel="noopener">
+            打开发布器
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+          </a>
+          <a class="btn btn-ghost" href="../assets/files/caliper-sample-002mm-20.pdf" download>下载示例 PDF</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap">
+      <div class="foot-top">
+        <div class="foot-brand-wrap">
+          <p class="foot-brand">zzlltt</p>
+          <p class="foot-tagline">刻度之间与单词练习。都免费，代码公开。</p>
+        </div>
+        <div class="foot-cols">
+          <div class="foot-col">
+            <h3>工具</h3>
+            <a href="../index.html">全部工具</a>
+            <a href="../worddrill/">单词练习</a>
+          </div>
+          <div class="foot-col">
+            <h3>代码</h3>
+            <a href="https://github.com/SpeakerC/vernier-caliper" target="_blank" rel="noopener">vernier-caliper</a>
+            <a href="https://github.com/SpeakerC" target="_blank" rel="noopener">GitHub 主页</a>
+          </div>
+          <div class="foot-col">
+            <h3>更多</h3>
+            <a href="https://ybkc.zzlltt.xyz/" target="_blank" rel="noopener">打开发布器</a>
+            <a href="../assets/files/caliper-sample-002mm-20.pdf" download>示例 PDF</a>
+            <a href="https://github.com/SpeakerC/vernier-caliper/issues" target="_blank" rel="noopener">反馈问题</a>
+          </div>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>© <span data-year>2026</span> 2816 · 刻度之间</span>
+        <span>纯静态页面 · PDF 在本地生成</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="关闭">✕</button>
+    <img alt="">
+    <p class="lightbox-cap"></p>
+  </div>
+</body>
+</html>
+
