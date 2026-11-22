@@ -752,6 +752,111 @@ ul, ol { padding: 0; list-style: none; }
 .install-step h3 { font-size: 17px; letter-spacing: -0.02em; }
 .install-step p { margin-top: 6px; color: var(--muted); font-size: 13.5px; line-height: 1.75; }
 
+/* ---------- 支持的设备 ---------- */
+.device-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 2.2vw, 24px);
+  margin-top: clamp(34px, 4.5vw, 50px);
+  align-items: stretch;
+}
+.device-card {
+  display: flex;
+  flex-direction: column;
+  padding: clamp(22px, 2.6vw, 30px);
+  border-radius: var(--radius-l);
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 24px 60px -56px rgba(20, 22, 40, 0.5);
+  transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
+}
+.device-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 34px 80px -56px rgba(20, 22, 40, 0.5);
+}
+.device-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.device-ico {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: var(--brand-soft);
+  color: var(--brand);
+}
+.device-ico svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.device-os {
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--faint);
+  text-align: right;
+}
+.device-card h3 {
+  margin-top: 20px;
+  font-size: 19px;
+  letter-spacing: -0.02em;
+}
+.device-card p {
+  margin-top: 8px;
+  flex: 1;
+  color: var(--muted);
+  font-size: 13.5px;
+  line-height: 1.8;
+}
+.device-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 18px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  color: var(--ink);
+  font-size: 13.5px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.device-link:hover { color: var(--brand); }
+.device-link svg {
+  width: 14px;
+  height: 14px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.device-meta {
+  display: block;
+  margin-top: 6px;
+  font-family: var(--mono);
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
+  color: var(--faint);
+}
+.device-note {
+  margin-top: 24px;
+  text-align: center;
+  color: var(--faint);
+  font-size: 12.5px;
+  line-height: 1.8;
+}
 /* ---------- 安静声明 ---------- */
 .quiet {
   padding: clamp(64px, 8vw, 110px) 0;
@@ -1189,6 +1294,7 @@ body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492
   .float-card b { font-size: 18px; }
 
   .res-grid { grid-template-columns: 1fr; }
+  .device-grid { grid-template-columns: 1fr; }
   .res-card .sheet-thumb { max-width: 420px; margin-inline: auto; }
 
   .answer-stage { grid-template-columns: 1fr; gap: 26px; max-width: 420px; }
