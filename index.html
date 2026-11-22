@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>zzlltt · 背单词，和出读数题</title>
-  <meta name="description" content="两个自用的小工具：单词练习 WordDrill 用五种题型和间隔重复背单词；刻度之间把游标卡尺读数练习排成白底 A4 PDF。免费、不用注册、离线可用。">
-  <meta name="theme-color" content="#f7f4ec">
+  <title>单词练习 WordDrill · 把单词练成自己的</title>
+  <meta name="description" content="英译汉、汉译英、默写、听音、例句填词，五种方式练同一批词。答错的第二天再来，答对的慢慢隔久一点。内置高中 3500 词与四级，也能导入自己的词表；数据只留在本机。">
+  <meta name="theme-color" content="#f6f7ff">
   <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="assets/css/site.css">
@@ -13,254 +13,376 @@
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="zzlltt">
-  <meta property="og:title" content="zzlltt · 背单词，和出读数题">
-  <meta property="og:description" content="两个自用的小工具：单词练习 WordDrill 与「刻度之间」游标卡尺简笔画。免费、不用注册、离线可用。">
+  <meta property="og:title" content="单词练习 WordDrill · 把单词练成自己的">
+  <meta property="og:description" content="五种练法、间隔复习、学习报告。8,390 条内置词条，数据只留在本机。">
   <meta property="og:url" content="https://speakerc.github.io/">
-  <meta property="og:image" content="https://speakerc.github.io/assets/img/og-home.png">
+  <meta property="og:image" content="https://speakerc.github.io/assets/img/og-worddrill.png">
   <meta name="twitter:card" content="summary_large_image">
   <script src="assets/js/site.js" defer></script>
 </head>
-<body>
+<body class="type-wd">
   <a class="skip" href="#main">跳到正文</a>
 
-  <header class="site-head" data-head>
-    <div class="wrap head-inner">
-      <a class="brand" href="./index.html" aria-label="zzlltt 首页">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-          <rect x="3" y="3" width="17" height="17" rx="5.5" fill="#3f5bd9"></rect>
-          <rect x="12" y="12" width="17" height="17" rx="5.5" fill="#a64a35" opacity=".92"></rect>
+  <nav class="nav" data-nav aria-label="主导航">
+    <div class="wrap nav-inner">
+      <a class="brand" href="./" aria-label="zzlltt 首页">
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="3" y="3" width="17" height="17" rx="5.5" fill="#4c5cf5"></rect>
+          <rect x="12" y="12" width="17" height="17" rx="5.5" fill="#9d3f2b" opacity=".92"></rect>
         </svg>
-        <span class="brand-name">zzlltt<em>小工具</em></span>
+        <b>zzlltt</b>
       </a>
-      <nav class="head-nav" aria-label="主导航">
-        <a href="#tools">工具</a>
-        <a href="#about">关于</a>
-        <a class="head-gh" href="https://github.com/SpeakerC" target="_blank" rel="noopener">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"></path></svg>
-          GitHub
+      <div class="switcher">
+        <a href="./" aria-current="page">单词练习</a>
+        <a href="ybkc/">刻度之间</a>
+      </div>
+      <div class="nav-right">
+        <a class="nav-link" href="#faq">常见问题</a>
+        <a class="btn btn-primary" href="https://wordrill.zzlltt.xyz/" target="_blank" rel="noopener">
+          打开应用
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
         </a>
-      </nav>
+      </div>
     </div>
-  </header>
+  </nav>
 
   <main id="main">
-    <section class="hero">
-      <div class="wrap hero-grid">
-        <div class="hero-main">
-          <p class="eyebrow"><span class="mark-dot"></span>zzlltt · 两个自用的小工具</p>
-          <h1 class="hero-title">
-            背单词，<br>
-            <span class="line-2">和出<span class="accent-word">读数题</span>。</span>
-          </h1>
-          <p class="hero-lede">
-            两个每天都会用到的小东西：<strong>单词练习</strong>把高中 3500 词和四级词装进浏览器，
-            按记忆曲线出题、复习、出报告；<strong>刻度之间</strong>把游标卡尺读数练习排成一页白底 A4，
-            选好分度值和题数就能打印。都不用注册，数据留在你自己的设备里。
+    <section class="hero hero--wd">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">WordDrill · 单词练习</p>
+          <h1>把单词，<br>练成自己的。</h1>
+          <p class="lede">
+            看英文选中文，看中文写英文，听发音拼出来。答错的第二天再来，
+            答对的慢慢隔久一点。词表、进度、错题，都在这台设备里。
           </p>
           <div class="hero-actions">
-            <a class="btn btn-ink" href="#tools">
-              看看这两个工具
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v15M6 13l6 6 6-6"></path></svg>
-            </a>
-            <a class="btn btn-ghost" href="https://github.com/SpeakerC" target="_blank" rel="noopener">
-              GitHub
+            <a class="btn btn-brand" href="https://wordrill.zzlltt.xyz/" target="_blank" rel="noopener">
+              开始练习
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
             </a>
+            <a class="btn btn-quiet" href="#modes">看看怎么练</a>
           </div>
-          <ul class="hero-facts">
-            <li>免费</li>
-            <li>不用注册</li>
-            <li>断网可用</li>
-            <li>数据不上传</li>
-          </ul>
+          <p class="hero-note">免费 · 不用注册 · 装到桌面后断网也能用</p>
         </div>
 
-        <aside class="hero-index" aria-label="工具索引">
-          <a href="worddrill/">
-            <span class="hi-no">01</span>
-            <span class="hi-text"><b>单词练习</b><small>背单词 · 五种题型</small></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-          </a>
-          <a href="ybkc/">
-            <span class="hi-no">02</span>
-            <span class="hi-text"><b>刻度之间</b><small>游标卡尺 · A4 练习纸</small></span>
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-          </a>
-          <p class="hi-note">都免费，不用注册。<br>数据只留在你自己的设备上。</p>
-        </aside>
+        <div class="hero-art" data-parallax>
+          <div class="window window--main">
+            <div class="window-bar" aria-hidden="true">
+              <i></i><i></i><i></i><span>wordrill.zzlltt.xyz</span>
+            </div>
+            <img src="assets/img/wd-home.png" width="1800" height="1125" alt="单词练习桌面端首页">
+          </div>
+          <span class="phone phone--float" aria-hidden="true">
+            <span class="phone-screen"><img src="assets/img/wd-home-mobile.png" width="1170" height="2532" alt=""></span>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-stats">
+        <div class="wrap stats">
+          <div class="stat"><b>8,390</b><span>条内置词条</span></div>
+          <div class="stat"><b>5</b><span>种练法</span></div>
+          <div class="stat"><b>91<em>%</em></b><span>词条带双语例句</span></div>
+          <div class="stat"><b>0</b><span>账号、广告与服务器</span></div>
+        </div>
       </div>
     </section>
 
-    <section class="tools wrap" id="tools" aria-labelledby="toolsTitle">
-      <div class="section-head">
-        <div class="head-left">
-          <span class="index">01 — 02</span>
-          <h2 id="toolsTitle">两个工具</h2>
-        </div>
-        <p class="head-note">都从一个很具体的小问题开始：今天背哪 20 个词？这一页读数题从哪里来？</p>
-      </div>
-
-      <article class="tool reveal">
-        <a class="tool-media" href="worddrill/" aria-label="进入单词练习官网">
-          <div class="browser">
-            <div class="browser-bar">
-              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="browser-url">wordrill.zzlltt.xyz</span>
-              <span class="browser-live">online</span>
-            </div>
-            <div class="browser-shot browser-shot--crop">
-              <img src="assets/img/wd-home.png" alt="单词练习桌面端首页：左侧导航、词库进度与五种练习方式" loading="lazy" width="1440" height="900">
-            </div>
-          </div>
-        </a>
-        <div class="tool-copy">
-          <p class="tool-no"><b>01</b><i></i>学习 · 词汇</p>
-          <h3 class="tool-title">单词练习<span class="en">WordDrill</span></h3>
-          <p class="tool-lede">
-            英译汉、汉译英、默写、听音拼写、例句填词，五种方式轮着来。每轮只抽没练过的词，
-            答错的按记忆曲线第二天再来；今天练了多少、哪些词最该复习，报告里都写着。
-          </p>
-          <ul class="chips">
-            <li>8,390 内置词条</li>
-            <li>五种题型</li>
-            <li>PWA 可安装</li>
-          </ul>
-          <div class="tool-actions">
-            <a class="btn btn-sm btn-ink" href="worddrill/">官网与介绍</a>
-            <a class="text-link" href="https://wordrill.zzlltt.xyz/" target="_blank" rel="noopener">
-              直接打开
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-            </a>
-          </div>
-        </div>
-      </article>
-
-      <article class="tool tool--reverse reveal">
-        <a class="tool-media" href="ybkc/" aria-label="进入刻度之间官网">
-          <div class="browser">
-            <div class="browser-bar">
-              <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="browser-url">ybkc.zzlltt.xyz</span>
-              <span class="browser-live">online</span>
-            </div>
-            <div class="browser-shot browser-shot--crop">
-              <img src="assets/img/caliper-app.png" alt="刻度之间界面：左侧分度值与题数设置，右侧实时 A4 练习纸预览" loading="lazy" width="1440" height="1000">
-            </div>
-          </div>
-        </a>
-        <div class="tool-copy">
-          <p class="tool-no"><b>02</b><i></i>教学 · 物理</p>
-          <h3 class="tool-title">刻度之间<span class="en">Vernier</span></h3>
-          <p class="tool-lede">
-            0.1 / 0.05 / 0.02 mm 三种分度值，1–60 题随便定，生成只有刻度的白底 A4 练习纸。
-            要讲评就打开答案版，读数直接印在横线上；学生版和讲评版用的是同一组题。
-          </p>
-          <ul class="chips">
-            <li>三种分度值</li>
-            <li>每页 20 题</li>
-            <li>一键导出 PDF</li>
-          </ul>
-          <div class="tool-actions">
-            <a class="btn btn-sm btn-ink" href="ybkc/">官网与介绍</a>
-            <a class="text-link" href="https://ybkc.zzlltt.xyz/" target="_blank" rel="noopener">
-              直接打开
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-            </a>
-          </div>
-        </div>
-      </article>
-    </section>
-
-    <section class="principles" aria-labelledby="principlesTitle">
+    <section class="section section--dark" id="modes">
       <div class="wrap">
-        <div class="section-head">
-          <div class="head-left">
-            <span class="index">共同的做法</span>
-            <h2 id="principlesTitle">四个一样的选择</h2>
-          </div>
-          <p class="head-note">两个工具是分开的，但做东西的习惯是一致的。</p>
+        <div class="sec-head reveal">
+          <p class="eyebrow">五种练法</p>
+          <h2>同一个词，<br>换五种方式见面。</h2>
+          <p>选择题的干扰项专挑长得像的词——adapt、adopt、admit 放在一起，才真的分得清。</p>
         </div>
-        <ol class="principle-grid">
-          <li class="principle">
-            <span class="principle-no">01</span>
-            <h3>不登录，也不上传</h3>
-            <p>没有账号系统。词表、进度、错题都留在浏览器的本地存储里，换设备靠导出备份。</p>
-          </li>
-          <li class="principle">
-            <span class="principle-no">02</span>
-            <h3>断网也能打开</h3>
-            <p>页面和词表缓存在本地，装到桌面就是一个离线应用；练习纸更是生成完就断网也不影响。</p>
-          </li>
-          <li class="principle">
-            <span class="principle-no">03</span>
-            <h3>一个网页就够</h3>
-            <p>原生 HTML / CSS / JS，没有构建步骤、没有运行时依赖，也不用等安装包。</p>
-          </li>
-          <li class="principle">
-            <span class="principle-no">04</span>
-            <h3>代码是公开的</h3>
-            <p>两个项目都在 GitHub 上，可以自己改，也可以 fork 一份部署到自己的域名。</p>
-          </li>
-        </ol>
+
+        <div class="mode-tabs reveal" role="tablist" aria-label="练习方式">
+          <button class="mode-tab" role="tab" aria-selected="true" data-mode
+                  data-src="assets/img/wd-mode-1.png" data-idx="01 / 05"
+                  data-title="英译汉" data-caption="看英文，从四个中文释义里选。干扰项是形近词。"
+                  data-alt="英译汉练习界面">英译汉</button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode tabindex="-1"
+                  data-src="assets/img/wd-mode-2.png" data-idx="02 / 05"
+                  data-title="汉译英" data-caption="看中文，从四个英文单词里选。"
+                  data-alt="汉译英练习界面">汉译英</button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode tabindex="-1"
+                  data-src="assets/img/wd-mode-3.png" data-idx="03 / 05"
+                  data-title="单词默写" data-caption="看释义拼写，首字母和字母数会给提示。"
+                  data-alt="单词默写界面">默写</button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode tabindex="-1"
+                  data-src="assets/img/wd-mode-4.png" data-idx="04 / 05"
+                  data-title="听音拼写" data-caption="听发音写单词，题面不显示中文。"
+                  data-alt="听音拼写界面">听音</button>
+          <button class="mode-tab" role="tab" aria-selected="false" data-mode tabindex="-1"
+                  data-src="assets/img/wd-mode-5.png" data-idx="05 / 05"
+                  data-title="例句填词" data-caption="给中文句意和挖空例句，填出原词或变形。"
+                  data-alt="例句填词界面">例句</button>
+        </div>
+
+        <div class="mode-stage reveal">
+          <div class="window mode-shot">
+            <div class="window-bar" aria-hidden="true">
+              <i></i><i></i><i></i><span>wordrill.zzlltt.xyz</span>
+            </div>
+            <img id="modeShot" src="assets/img/wd-mode-1.png" width="2880" height="1520" alt="英译汉练习界面">
+          </div>
+        </div>
+        <div class="mode-meta">
+          <p><strong id="modeCapTitle">英译汉</strong><span id="modeCapText">看英文，从四个中文释义里选。干扰项是形近词。</span></p>
+          <span class="idx" id="modeCapIdx">01 / 05</span>
+        </div>
       </div>
     </section>
 
-    <section class="about wrap" id="about" aria-labelledby="aboutTitle">
-      <div class="about-grid">
-        <div>
-          <p class="eyebrow">关于</p>
-          <h2 id="aboutTitle">为什么是<br>这两个？</h2>
+    <section class="section">
+      <div class="wrap split">
+        <div class="reveal">
+          <p class="eyebrow">间隔复习</p>
+          <h2>把复习，<br>交给时间。</h2>
+          <p class="lede" style="margin-top:22px">
+            每答一题，它替你排好下一次：隔一天、两天、四天，然后一周、半月、一月。
+            答错了就回到明天，重新来。
+          </p>
+          <p class="lede" style="margin-top:14px">
+            首页会告诉你今天到期多少个词。点一下，就是今天该复习的那些。
+          </p>
         </div>
-        <div class="about-copy">
-          <p class="about-quote">「工具最好安静一点：打开就能用，用完就退到背景里。」</p>
-          <p>
-            单词练习最早是 Android 版 WordDrill 的网页移植。想要的很具体：不用装 App，
-            在教室的电脑、家里的平板、手机浏览器里都能接着背同一本词表。后来它慢慢长出了五种题型、
-            间隔重复和学习报告。
+        <div class="curve-card reveal">
+          <svg viewBox="0 0 520 300" role="img" aria-label="复习间隔示意：1、2、4、7、15、30、60 天">
+            <defs>
+              <linearGradient id="curveLine" x1="0" y1="1" x2="1" y2="0">
+                <stop offset="0" stop-color="#4c5cf5"/>
+                <stop offset="1" stop-color="#8b7bff"/>
+              </linearGradient>
+              <linearGradient id="curveFill" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#4c5cf5" stop-opacity=".18"/>
+                <stop offset="1" stop-color="#4c5cf5" stop-opacity="0"/>
+              </linearGradient>
+            </defs>
+            <g stroke="rgba(11,11,14,.07)" stroke-width="1">
+              <line x1="20" y1="60" x2="500" y2="60"/>
+              <line x1="20" y1="120" x2="500" y2="120"/>
+              <line x1="20" y1="180" x2="500" y2="180"/>
+              <line x1="20" y1="240" x2="500" y2="240"/>
+            </g>
+            <path d="M20 262 C 60 258, 80 250, 100 244 C 140 234, 160 222, 190 210 C 240 190, 270 168, 300 140 C 350 96, 380 76, 420 58 C 450 44, 478 36, 500 32 L500 276 L20 276 Z" fill="url(#curveFill)"/>
+            <path d="M20 262 C 60 258, 80 250, 100 244 C 140 234, 160 222, 190 210 C 240 190, 270 168, 300 140 C 350 96, 380 76, 420 58 C 450 44, 478 36, 500 32" fill="none" stroke="url(#curveLine)" stroke-width="3" stroke-linecap="round"/>
+            <g fill="#4c5cf5">
+              <circle cx="20" cy="262" r="4"/>
+              <circle cx="100" cy="244" r="4"/>
+              <circle cx="190" cy="210" r="4"/>
+              <circle cx="300" cy="140" r="4"/>
+              <circle cx="420" cy="58" r="4"/>
+              <circle cx="500" cy="32" r="4"/>
+            </g>
+          </svg>
+          <div class="curve-label">
+            <span>1</span><span>2</span><span>4</span><span>7</span><span>15</span><span>30</span><span>60</span><span class="unit">天</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--soft">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow">学习报告</p>
+          <h2>练过的，都算数。</h2>
+          <p>今天练了多少、连续几天、哪些词快忘了，报告里都写着。还能导成一张图，留着自己看。</p>
+        </div>
+        <div class="report-stage reveal">
+          <div class="window">
+            <div class="window-bar" aria-hidden="true">
+              <i></i><i></i><i></i><span>wordrill.zzlltt.xyz/#/report</span>
+            </div>
+            <img src="assets/img/wd-report.png" width="1800" height="1125" alt="学习报告：今日进度、连续打卡、一年热力图与分题型正确率" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark">
+      <div class="wrap split split--rev">
+        <div class="list-visual reveal">
+          <div class="window">
+            <div class="window-bar" aria-hidden="true">
+              <i></i><i></i><i></i><span>wordrill.zzlltt.xyz/#/list</span>
+            </div>
+            <img src="assets/img/wd-list.png" width="1800" height="1125" alt="词表：搜索、星标、屏蔽" loading="lazy">
+          </div>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">词表</p>
+          <h2>词表是你自己的。</h2>
+          <p class="lede" style="margin-top:22px;color:rgba(255,255,255,.66)">
+            把 Markdown 或文本拖进来就行，序号列会自动忽略，重复的词跳过。
+            导入之后还能接着追加、改释义、把不想练的词收起来。
           </p>
-          <p>
-            刻度之间则来自物理课上一件很具体的事——找不到现成的游标卡尺读数练习，
-            于是写了一个能选分度值、定题数、直接出 A4 PDF 的网页。刻度只留必要的，题目只取读数附近的一段。
+          <p class="lede" style="margin-top:14px;color:rgba(255,255,255,.66)">
+            格式乱得没法看，可以让 AI 整理成英文、词性、汉语三列，
+            逐行改完再入库。它只整理这三列，不替你写例句。
           </p>
-          <p>两个工具都没有广告，也没有「升级到 Pro」。如果它们刚好也能帮你省一点时间，那就很好。</p>
-          <p class="about-sign">— 2816</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap install-grid">
+        <div class="install-phone-wrap reveal">
+          <span class="phone">
+            <span class="phone-screen"><img src="assets/img/wd-home-mobile.png" width="1170" height="2532" alt="手机端单词练习首页" loading="lazy"></span>
+          </span>
+        </div>
+        <div class="reveal">
+          <p class="eyebrow">装到桌面</p>
+          <h2>打开一次，<br>以后点图标。</h2>
+          <p class="lede" style="margin-top:20px">
+            iPhone、Android、电脑都能把它放到桌面上。装好之后全屏、没有地址栏，
+            断网也能照常背。
+          </p>
+          <div class="install-steps">
+            <div class="install-step">
+              <span class="no">01</span>
+              <div>
+                <h3>用浏览器打开</h3>
+                <p>Safari、Chrome、Edge 都行，不需要应用商店。</p>
+              </div>
+            </div>
+            <div class="install-step">
+              <span class="no">02</span>
+              <div>
+                <h3>添加到主屏幕</h3>
+                <p>iPhone 在「分享」里，Android 在菜单里，电脑在地址栏右侧。</p>
+              </div>
+            </div>
+            <div class="install-step">
+              <span class="no">03</span>
+              <div>
+                <h3>从桌面打开</h3>
+                <p>第一次打开过的内容会留在本地，之后没网也能练。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quiet">
+      <div class="wrap quiet-inner">
+        <div class="reveal">
+          <p class="eyebrow">数据</p>
+          <h2>不经过任何服务器。</h2>
+          <p style="margin-top:18px">
+            单词、进度、错题、复习排期，都在这台设备的浏览器里。没有账号，也没有「同步失败」。
+            换设备时导出一份 JSON，在新设备上恢复就好。
+          </p>
+        </div>
+        <div class="reveal">
+          <p style="color:var(--ink-2);font-size:15px;line-height:1.9">
+            备份默认每 6 小时存一份，保留最近 3 份。清理浏览器数据之前，
+            记得先去「设置 → 数据与备份」导出一份。
+          </p>
+          <p style="margin-top:18px">
+            <a class="link-arrow" href="https://github.com/SpeakerC/worddrill-web" target="_blank" rel="noopener">
+              看看它是怎么写的
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+            </a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" id="faq">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <p class="eyebrow">常见问题</p>
+          <h2>你可能想问的</h2>
+        </div>
+        <div class="faq">
+          <details>
+            <summary>需要注册吗？</summary>
+            <div class="answer">不用。打开就能练，数据保存在这台设备的浏览器里，也不会有「找回密码」这回事。</div>
+          </details>
+          <details>
+            <summary>断网还能用吗？</summary>
+            <div class="answer">装到桌面之后可以。页面和词表都缓存在本地，断网照常出题。只有「AI 智能整理」需要联网，它要把你粘贴的文本发到解析接口。</div>
+          </details>
+          <details>
+            <summary>换手机或换电脑，进度怎么迁？</summary>
+            <div class="answer">在旧设备的「设置 → 数据与备份」里点「导出备份」，拿到一个 JSON 文件；在新设备上「恢复备份」选它就行。注意恢复会覆盖新设备上的当前数据。</div>
+          </details>
+          <details>
+            <summary>和 Android 版 WordDrill 是什么关系？</summary>
+            <div class="answer">网页版是 Android 版的移植，现在有五种练法。Android 版更全一些（七种题型、SM-2、音标与搭配、离线语音包），两边的数据不互通。可以去 <a href="https://github.com/SpeakerC/worddrill" target="_blank" rel="noopener">GitHub</a> 看看。</div>
+          </details>
+          <details>
+            <summary>内置词表只有两本？</summary>
+            <div class="answer">默认放了高中 3500 词和大学英语四级，一共 8,390 条。想要别的词表，导进来就行；内置的两本也可以用最新词表重建，星标、错题和复习记录会尽量保留。</div>
+          </details>
+          <details>
+            <summary>要付费吗？有广告吗？</summary>
+            <div class="answer">都免费，没有广告，也没有内购。代码是 GPLv3 开源的，你可以自己改，或者部署一份给自己用。</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="wrap">
+        <div class="cta-inner">
+          <div>
+            <p class="eyebrow">现在开始</p>
+            <h2>今天先背 20 个词。</h2>
+            <p>打开就会出题，不用设置，也不用注册。</p>
+          </div>
+          <div class="cta-actions">
+            <a class="btn btn-light" href="https://wordrill.zzlltt.xyz/" target="_blank" rel="noopener">
+              打开单词练习
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+            </a>
+            <a class="btn btn-ghost-w" href="https://github.com/SpeakerC/worddrill-web" target="_blank" rel="noopener">查看源码</a>
+          </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-foot">
+  <footer class="footer">
     <div class="wrap">
-      <div class="foot-top">
-        <div class="foot-brand-wrap">
-          <p class="foot-brand">zzlltt</p>
-          <p class="foot-tagline">两个小工具：一个用来背单词，一个用来出读数练习。都免费，代码公开。</p>
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand">zzlltt</p>
+          <p class="footer-tag">两个自用的小工具。都免费，代码公开，数据留在你自己的设备里。</p>
         </div>
-        <div class="foot-cols">
-          <div class="foot-col">
-            <h3>工具</h3>
-            <a href="worddrill/">单词练习</a>
-            <a href="ybkc/">刻度之间</a>
-          </div>
-          <div class="foot-col">
-            <h3>代码</h3>
-            <a href="https://github.com/SpeakerC/worddrill-web" target="_blank" rel="noopener">worddrill-web</a>
-            <a href="https://github.com/SpeakerC/vernier-caliper" target="_blank" rel="noopener">vernier-caliper</a>
-            <a href="https://github.com/SpeakerC" target="_blank" rel="noopener">GitHub 主页</a>
-          </div>
-          <div class="foot-col">
-            <h3>更多</h3>
-            <a href="https://github.com/SpeakerC/worddrill" target="_blank" rel="noopener">Android 版 WordDrill</a>
-            <a href="https://github.com/SpeakerC/worddrill-web/issues" target="_blank" rel="noopener">反馈问题</a>
-          </div>
+        <div>
+          <h4>工具</h4>
+          <a href="./">单词练习</a>
+          <a href="ybkc/">刻度之间</a>
+        </div>
+        <div>
+          <h4>代码</h4>
+          <a href="https://github.com/SpeakerC/worddrill-web" target="_blank" rel="noopener">worddrill-web</a>
+          <a href="https://github.com/SpeakerC/worddrill" target="_blank" rel="noopener">Android 版</a>
+          <a href="https://github.com/SpeakerC" target="_blank" rel="noopener">GitHub 主页</a>
+        </div>
+        <div>
+          <h4>更多</h4>
+          <a href="https://github.com/SpeakerC/worddrill-web/releases/latest" target="_blank" rel="noopener">iOS 描述文件</a>
+          <a href="https://github.com/SpeakerC/worddrill-web/issues" target="_blank" rel="noopener">反馈问题</a>
         </div>
       </div>
-      <div class="foot-bottom">
-        <span>© <span data-year>2026</span> 2816 · 两个工具都可以免费使用</span>
-        <span>由 GitHub Pages 托管</span>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> 2816 · 单词练习 WordDrill</span>
+        <span>GPLv3 · 由 GitHub Pages 托管</span>
       </div>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button class="lightbox-close" type="button" aria-label="关闭">✕</button>
+    <img alt="">
+    <p class="lightbox-cap"></p>
+  </div>
 </body>
 </html>
-

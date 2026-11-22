@@ -3,50 +3,48 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>页面不存在 · zzlltt</title>
+  <title>这一页不在刻度上 · zzlltt</title>
   <meta name="robots" content="noindex">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="/assets/css/site.css">
   <style>
-    .nf { min-height: 72vh; display: grid; align-content: center; padding-block: 80px; }
-    .nf .code { font-family: var(--font-mono); font-size: 12px; letter-spacing: .2em; color: var(--muted); }
-    .nf h1 { margin-top: 18px; font-size: clamp(40px, 7vw, 78px); line-height: 1.1; }
-    .nf p { margin-top: 16px; max-width: 520px; color: var(--ink-2); font-size: 15px; line-height: 1.9; }
-    .nf .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
+    .nf { min-height: 62vh; display: grid; align-content: center; padding-block: 90px 110px; }
+    .nf .code { font-family: var(--mono); font-size: 11.5px; letter-spacing: .18em; color: var(--muted); }
+    .nf h1 { margin-top: 18px; font-size: clamp(38px, 6vw, 70px); letter-spacing: -.045em; }
+    .nf p { margin-top: 16px; max-width: 520px; color: var(--muted); font-size: 15px; line-height: 1.9; }
+    .nf .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
   </style>
 </head>
-<body>
-  <header class="site-head" data-head>
-    <div class="wrap head-inner">
+<body class="type-wd">
+  <nav class="nav" aria-label="主导航">
+    <div class="wrap nav-inner">
       <a class="brand" href="/" aria-label="zzlltt 首页">
-        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
-          <rect x="3" y="3" width="17" height="17" rx="5.5" fill="#3f5bd9"></rect>
-          <rect x="12" y="12" width="17" height="17" rx="5.5" fill="#a64a35" opacity=".92"></rect>
+        <svg viewBox="0 0 32 32" aria-hidden="true">
+          <rect x="3" y="3" width="17" height="17" rx="5.5" fill="#4c5cf5"></rect>
+          <rect x="12" y="12" width="17" height="17" rx="5.5" fill="#9d3f2b" opacity=".92"></rect>
         </svg>
-        <span class="brand-name">zzlltt<em>小工具</em></span>
+        <b>zzlltt</b>
       </a>
-      <nav class="head-nav" aria-label="主导航">
-        <a href="/">首页</a>
-        <a href="/worddrill/">单词练习</a>
+      <div class="switcher">
+        <a href="/">单词练习</a>
         <a href="/ybkc/">刻度之间</a>
-      </nav>
+      </div>
     </div>
-  </header>
+  </nav>
 
   <main class="wrap nf">
     <p class="code">404 · NOT FOUND</p>
     <h1>这一页不在刻度上。</h1>
-    <p>地址可能写错了，或者页面已经搬走。回到首页，两个工具都还在。</p>
+    <p>地址可能写错了，或者页面已经搬走。两个工具都还在，从上面切换就好。</p>
     <div class="links">
-      <a class="btn btn-ink" href="/">回到首页</a>
-      <a class="btn btn-ghost" href="/worddrill/">单词练习</a>
-      <a class="btn btn-ghost" href="/ybkc/">刻度之间</a>
+      <a class="btn btn-brand" href="/">回单词练习</a>
+      <a class="btn btn-quiet" href="/ybkc/">去刻度之间</a>
     </div>
   </main>
 
-  <footer class="site-foot">
+  <footer class="footer">
     <div class="wrap">
-      <div class="foot-bottom" style="margin-top:0;border-top:0;padding-top:0">
+      <div class="footer-bottom" style="margin-top:0;border-top:0;padding-top:0">
         <span>© <span data-year>2026</span> 2816 · zzlltt</span>
         <span>由 GitHub Pages 托管</span>
       </div>
