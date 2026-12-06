@@ -1334,6 +1334,7 @@ body.type-bio .cta-inner { background: linear-gradient(118deg, #0d3d2c 0%, #1e5b
 
 /* ---------- 响应式 ---------- */
 @media (max-width: 1080px) {
+  .bank-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .hero-inner { grid-template-columns: 1fr; gap: 10px; padding-top: 56px; }
   .hero-copy { padding-bottom: 0; }
   .hero-art { min-height: 440px; margin-top: 20px; }

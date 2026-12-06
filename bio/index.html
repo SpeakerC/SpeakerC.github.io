@@ -121,35 +121,28 @@
         <div class="sec-head reveal">
           <p class="eyebrow">题库</p>
           <h2>三套题库，跟着教材走</h2>
-          <p>教材同步两套，专题一套，按章节整理好。JSON 文件可以直接下载核对。</p>
+          <p>教材同步两套，专题一套，按章节整理好，打开就能练。</p>
         </div>
 
         <div class="bank-grid">
           <article class="bank-card reveal">
+            <h3>知识点填空</h3>
+            <p>把知识点里的关键处挖空，写出来才算真的掌握。填空题库不再随安装包内置，第一次使用在设置里输入邀请码兑换一次就能解锁。</p>
+            <span class="tag">FILL · 邀请码兑换</span>
+          </article>
+          <article class="bank-card reveal">
             <h3>选择性必修一</h3>
             <p>《稳态与调节》教材同步，240 题。</p>
-            <a class="device-link" href="../assets/files/bio-bank-sxb1.json" download>
-              下载题库 JSON
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-            </a>
             <span class="tag">BOOK · 240</span>
           </article>
           <article class="bank-card reveal">
             <h3>选择性必修二</h3>
             <p>《生物与环境》教材同步，195 题。</p>
-            <a class="device-link" href="../assets/files/bio-bank-sxb2.json" download>
-              下载题库 JSON
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-            </a>
             <span class="tag">BOOK · 195</span>
           </article>
           <article class="bank-card reveal">
             <h3>动物的稳态与调节</h3>
             <p>专题题库，明辨正误，323 题。</p>
-            <a class="device-link" href="../assets/files/bio-bank-topic-sxb1.json" download>
-              下载题库 JSON
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
-            </a>
             <span class="tag">TOPIC · 323</span>
           </article>
         </div>
@@ -247,7 +240,7 @@
           <article class="device-card reveal">
             <div class="device-top">
               <span class="device-ico" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><path d="M16.4 12.7c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.1-2.7.8-3.4.8-.7 0-1.8-.8-3-.8-1.5 0-2.9.9-3.7 2.3-1.6 2.7-.4 6.7 1.1 8.9.7 1.1 1.6 2.3 2.7 2.2 1.1 0 1.5-.7 2.8-.7 1.3 0 1.6.7 2.8.7 1.2 0 1.9-1.1 2.6-2.1.8-1.2 1.2-2.4 1.2-2.5-.1 0-2.7-1.1-2.7-3.5Z" fill="currentColor" stroke="none"/><path d="M14.1 5.8c.6-.7 1-1.7.9-2.7-.9.1-2 .6-2.6 1.3-.6.6-1.1 1.6-.9 2.6 1 .1 2-.5 2.6-1.2Z" fill="currentColor" stroke="none"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M7 10h10v5.5a2.5 2.5 0 0 1-2.5 2.5h-5A2.5 2.5 0 0 1 7 15.5V10Z"></path><path d="M8 10a4 4 0 0 1 8 0"></path><path d="m9.4 6.6-1-2M14.6 6.6l1-2"></path><path d="M10 13.4h.01M14 13.4h.01"></path></svg>
               </span>
               <span class="device-os">ANDROID</span>
             </div>
@@ -255,13 +248,14 @@
             <p>APK 安装包 1.0.0：正误判断与知识点填空、错题本、掌握度记录、备份导出。下载后直接安装。</p>
             <a class="device-link" href="https://gitee.com/zzlltt1/bio-drill-release/releases/download/1.0.0/BioDrill-1.0.0-arm64.apk" target="_blank" rel="noopener">
               下载 APK
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v12M7 11l5 5 5-5M5 20h14"></path></svg>
             </a>
+            <span class="device-meta">APK · 1.0.0</span>
           </article>
           <article class="device-card reveal">
             <div class="device-top">
               <span class="device-ico" aria-hidden="true">
-                <svg viewBox="0 0 24 24"><rect x="5" y="2.5" width="14" height="19" rx="3.5"></rect><path d="M9.5 18.5h5"></path></svg>
+                <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M9 20h6M12 16v4"></path></svg>
               </span>
               <span class="device-os">IOS</span>
             </div>
@@ -271,6 +265,7 @@
               打开网页版
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"></path></svg>
             </a>
+            <span class="device-meta">PWA · 免安装</span>
           </article>
         </div>
       </div>
@@ -282,7 +277,7 @@
           <p class="eyebrow">源码</p>
           <h2>仓库里只有构建产物</h2>
           <p style="margin-top:18px">
-            生物练习是 Flutter 做的网页版，仓库里放的是构建产物，题库 JSON 可以直接下载核对。
+            生物练习是 Flutter 做的网页版，仓库里放的是构建产物，题库 JSON 在 <code>assets/assets/banks</code> 目录下。
             想整包拿走，点下面这个链接解压即可。
           </p>
           <p style="margin-top:18px">
@@ -335,7 +330,7 @@
           </details>
           <details>
             <summary>怎么核对题目？</summary>
-            <div class="answer">页面上的「题库」一节能直接下载三套 JSON，仓库里也在 <code>assets/assets/banks</code> 目录下。</div>
+            <div class="answer">仓库的 <code>assets/assets/banks</code> 目录下放着三套题库 JSON，文件名带哈希，打开就能看。</div>
           </details>
         </div>
       </div>    </section>
@@ -381,7 +376,6 @@
           <h4>更多</h4>
           <a href="https://bio.zzlltt.xyz/" target="_blank" rel="noopener">打开生物练习</a>
           <a href="https://gitee.com/zzlltt1/bio-drill-release/releases/download/1.0.0/BioDrill-1.0.0-arm64.apk" target="_blank" rel="noopener">APK 1.0.0</a>
-          <a href="../assets/files/bio-bank-sxb1.json" download>题库 JSON</a>
           <a href="https://github.com/SpeakerC/biodrill-web/issues" target="_blank" rel="noopener">反馈问题</a>
         </div>
       </div>
