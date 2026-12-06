@@ -48,6 +48,16 @@ body.type-yb {
   --soft-2: #efe7dc;
 }
 
+body.type-bio {
+  --brand: #1e5b45;
+  --brand-2: #3f8f6d;
+  --brand-soft: #e7f2ec;
+  --brand-ink: #0d2b21;
+  --brand-glow: rgba(31, 91, 69, 0.26);
+  --soft: #f4f8f5;
+  --soft-2: #e9f1ea;
+}
+
 *,
 *::before,
 *::after { box-sizing: border-box; }
@@ -329,6 +339,12 @@ ul, ol { padding: 0; list-style: none; }
     radial-gradient(1000px 560px at 74% 24%, rgba(196, 115, 79, 0.16), transparent 62%),
     radial-gradient(700px 480px at 6% 88%, rgba(157, 63, 43, 0.08), transparent 62%),
     linear-gradient(180deg, #faf6f0 0%, #fdfbf7 58%, #fff 100%);
+}
+.hero--bio {
+  background:
+    radial-gradient(1000px 560px at 74% 24%, rgba(31, 91, 69, 0.14), transparent 62%),
+    radial-gradient(700px 480px at 6% 88%, rgba(63, 143, 109, 0.10), transparent 62%),
+    linear-gradient(180deg, #f4f8f5 0%, #fbfdfb 58%, #fff 100%);
 }
 .hero::after {
   content: "";
@@ -1005,6 +1021,45 @@ ul, ol { padding: 0; list-style: none; }
   color: var(--faint);
 }
 
+/* ---------- 题库卡片 ---------- */
+.bank-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 36px);
+  margin-top: clamp(30px, 4vw, 48px);
+}
+.bank-card {
+  position: relative;
+  padding: 26px 24px 24px;
+  border: 1px solid rgba(11, 11, 14, 0.08);
+  border-radius: 18px;
+  background: #fff;
+  transition: border-color 0.2s, transform 0.2s;
+}
+.bank-card:hover { border-color: color-mix(in srgb, var(--brand) 45%, transparent); transform: translateY(-3px); }
+.bank-card h3 {
+  font-family: var(--latin);
+  font-size: 19px;
+  font-weight: 650;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+.bank-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  line-height: 1.8;
+  color: var(--muted);
+}
+.bank-card .tag {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.14em;
+  color: var(--faint);
+}
+
 /* ---------- 答案版 ---------- */
 .answer-stage {
   display: grid;
@@ -1142,6 +1197,7 @@ ul, ol { padding: 0; list-style: none; }
   color: #fff;
 }
 body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492e 55%, #bd6a45 100%); }
+body.type-bio .cta-inner { background: linear-gradient(118deg, #0d3d2c 0%, #1e5b45 55%, #3f8f6d 100%); }
 .cta-inner::after {
   content: "";
   position: absolute;
@@ -1306,6 +1362,15 @@ body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492
   .hero .lede { font-size: 15px; }
   .hero-actions .btn { flex: 1 1 auto; }
   .hero-art { min-height: 300px; }
+
+  @media (max-width: 520px) {
+    .wrap { padding-inline: 14px; }
+    .nav-inner { gap: 8px; }
+    .brand b { display: none; }
+    .switcher a { padding: 6px 8px; font-size: 11.5px; }
+    .nav .btn { padding: 0 8px; font-size: 11.5px; }
+    @media (max-width: 380px) { .nav .btn { display: none; } }
+  }
   .hero-art .phone--float { display: none; }
   .hero-art--yb { min-height: 360px; }
   .hero-art--yb .sheet--back { width: 190px; right: 38%; top: 2%; }
@@ -1343,6 +1408,7 @@ body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492
   .float-card b { font-size: 18px; }
 
   .res-grid { grid-template-columns: 1fr; }
+  .bank-grid { grid-template-columns: 1fr; }
   .device-grid { grid-template-columns: 1fr; }
   .device-steps ol { grid-template-columns: 1fr; }
   .res-card .sheet-thumb { max-width: 420px; margin-inline: auto; }

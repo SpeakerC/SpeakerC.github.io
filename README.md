@@ -1,11 +1,12 @@
-# zzlltt · 两个小工具
+# zzlltt · 三个小工具
 
-单词练习 **WordDrill** 与「刻度之间」游标卡尺简笔画的官网。
+单词练习 **WordDrill**、「刻度之间」游标卡尺简笔画与生物练习 **BioDrill** 的官网。
 
-进入站点默认是「单词练习」，顶部导航条可以切到「刻度之间」。
+进入站点默认是「单词练习」，顶部导航条可以切到「刻度之间」和「生物练习」。
 
 - 单词练习（站点根目录）：<https://zzlltt.xyz/> → 应用在 <https://wordrill.zzlltt.xyz/>
 - 刻度之间：<https://zzlltt.xyz/ybkc/> → 应用在 <https://ybkc.zzlltt.xyz/>
+- 生物练习：<https://zzlltt.xyz/bio/> → 应用在 <https://bio.zzlltt.xyz/>
 
 纯静态站点：原生 HTML / CSS / JS，没有构建步骤，没有运行时依赖，直接由 GitHub Pages 托管。
 
@@ -15,6 +16,7 @@
 .
 ├── index.html               # 单词练习官网（站点默认页）
 ├── ybkc/index.html          # 刻度之间官网
+├── bio/index.html           # 生物练习官网
 ├── worddrill/index.html     # 旧地址跳转：/worddrill/ → /
 ├── 404.html                 # 自定义 404（绝对路径，只在站点根目录生效）
 ├── assets/
@@ -35,7 +37,7 @@
 - 字体：系统无衬线（HarmonyOS Sans / MiSans / PingFang / 微软雅黑），**不使用宋体/衬线**。
 - 结构：全幅渐变 hero + 整屏深色段落 + 大圆角媒体面板 + 大留白，参考消费电子官网的节奏。
 - 文案：标题短、书面；说明文字尽量口语，写具体的事，不堆形容词。
-- 两个工具共用一套组件（`.section`、`.mode-stage`、`.res-card`、`.cta` 等），靠 `body.type-wd` / `body.type-yb` 换主色。
+- 三个工具共用一套组件（`.section`、`.bank-card`、`.cta` 等），靠 `body.type-wd` / `body.type-yb` / `body.type-bio` 换主色。
 
 ## 本地预览
 
@@ -62,19 +64,22 @@ python -m http.server 8137
 
 ## 内容维护
 
-- 截图来自两个工具的真实界面（桌面 1440 宽、手机 390 宽），更新界面后重新截一次，
+- 截图来自三个工具的真实界面（桌面 1440 宽、手机 390 宽），更新界面后重新截一次，
   文件名保持不变就不用改 HTML：
   - `wd-home.png`、`wd-home-mobile.png`：首页与手机首页
   - `wd-mode-1..5.png`：五种练法（英译汉 / 汉译英 / 默写 / 听音 / 例句填词）
   - `wd-report.png`、`wd-list.png`：学习报告、词表
   - `caliper-sheet-01.png`、`-005.png`、`-002.png`：三种分度的样张
   - `caliper-sheet-answer.png`：答案版样张
+  - `bio-home.png`、`bio-home-mobile.png`：生物练习首页（桌面 1440、手机 390）
 - OG 图（`assets/img/og-*.png`）为 1200 × 630，用于分享卡片。
 - 文字内容的事实来源：
-  [worddrill-web](https://github.com/SpeakerC/worddrill-web) 与
-  [vernier-caliper](https://github.com/SpeakerC/vernier-caliper) 的 README。
+  [worddrill-web](https://github.com/SpeakerC/worddrill-web)、
+  [vernier-caliper](https://github.com/SpeakerC/vernier-caliper) 与
+  [biodrill-web](https://github.com/SpeakerC/biodrill-web)（题库 JSON 在其
+  `assets/assets/banks` 目录下）。
 
 ## 许可
 
 页面代码随本站仓库公开。两个工具各自的许可以其仓库为准：
-单词练习为 GPLv3；刻度之间暂未声明开源许可。
+单词练习为 GPLv3；刻度之间与生物练习暂未声明开源许可。
