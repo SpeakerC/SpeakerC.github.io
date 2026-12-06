@@ -6,7 +6,8 @@
 
 - 单词练习（站点根目录）：<https://zzlltt.xyz/> → 应用在 <https://wordrill.zzlltt.xyz/>
 - 刻度之间：<https://zzlltt.xyz/ybkc/> → 应用在 <https://ybkc.zzlltt.xyz/>
-- 生物练习：<https://zzlltt.xyz/bio/> → 应用在 <https://bio.zzlltt.xyz/>
+- 生物练习：<https://zzlltt.xyz/bio/> → 应用在 <https://bio.zzlltt.xyz/>，安卓 APK 在
+  <https://gitee.com/zzlltt1/bio-drill-release/releases/tag/1.0.0>
 
 纯静态站点：原生 HTML / CSS / JS，没有构建步骤，没有运行时依赖，直接由 GitHub Pages 托管。
 
