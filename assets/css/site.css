@@ -1189,13 +1189,6 @@ body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492
   letter-spacing: -0.02em;
   color: #fff;
 }
-.footer-tag {
-  margin-top: 12px;
-  max-width: 320px;
-  font-size: 13px;
-  line-height: 1.8;
-  color: #858a94;
-}
 .footer h4 {
   margin-bottom: 14px;
   font-family: var(--latin);
