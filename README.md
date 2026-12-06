@@ -72,6 +72,7 @@ python -m http.server 8137
   - `caliper-sheet-01.png`、`-005.png`、`-002.png`：三种分度的样张
   - `caliper-sheet-answer.png`：答案版样张
   - `bio-home.png`、`bio-home-mobile.png`：生物练习首页（桌面 1440、手机 390）
+  - `assets/files/bio-bank-*.json`：三套题库的下载副本（仓库原件在 biodrill-web 的 `assets/assets/banks`）
 - OG 图（`assets/img/og-*.png`）为 1200 × 630，用于分享卡片。
 - 文字内容的事实来源：
   [worddrill-web](https://github.com/SpeakerC/worddrill-web)、
