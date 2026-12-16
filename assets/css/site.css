@@ -1,5 +1,5 @@
 /* ==========================================================================
-   zzlltt · WordDrill / 刻度之间
+   zzlltt · WordDrill / 刻度之间 / 生物练习 / 文言精练
    视觉方向：大面积留白、整屏深色段落、大圆角媒体面板、无衬线
    ========================================================================== */
 
@@ -56,6 +56,16 @@ body.type-bio {
   --brand-glow: rgba(31, 91, 69, 0.26);
   --soft: #f4f8f5;
   --soft-2: #e9f1ea;
+}
+
+body.type-sino {
+  --brand: #9e2a22;
+  --brand-2: #c2523a;
+  --brand-soft: #f8ebe7;
+  --brand-ink: #3a120e;
+  --brand-glow: rgba(158, 42, 34, 0.28);
+  --soft: #f8f2e8;
+  --soft-2: #f0e7d8;
 }
 
 *,
@@ -345,6 +355,12 @@ ul, ol { padding: 0; list-style: none; }
     radial-gradient(1000px 560px at 74% 24%, rgba(31, 91, 69, 0.14), transparent 62%),
     radial-gradient(700px 480px at 6% 88%, rgba(63, 143, 109, 0.10), transparent 62%),
     linear-gradient(180deg, #f4f8f5 0%, #fbfdfb 58%, #fff 100%);
+}
+.hero--sino {
+  background:
+    radial-gradient(1000px 560px at 76% 24%, rgba(158, 42, 34, 0.14), transparent 62%),
+    radial-gradient(700px 480px at 6% 88%, rgba(46, 90, 76, 0.11), transparent 62%),
+    linear-gradient(180deg, #faf5ec 0%, #fdfbf6 58%, #fff 100%);
 }
 .hero::after {
   content: "";
@@ -776,6 +792,11 @@ ul, ol { padding: 0; list-style: none; }
   margin-top: clamp(34px, 4.5vw, 50px);
   align-items: stretch;
 }
+.device-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 860px;
+  margin-inline: auto;
+}
 .device-card {
   display: flex;
   flex-direction: column;
@@ -1060,6 +1081,56 @@ ul, ol { padding: 0; list-style: none; }
   color: var(--faint);
 }
 
+/* 五种题型：3 + 2 居中排列 */
+.drill-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(16px, 2.4vw, 26px);
+  margin-top: clamp(30px, 4vw, 48px);
+}
+.drill-grid .bank-card {
+  flex: 1 1 280px;
+  max-width: 380px;
+}
+
+/* 统计截图 + 手机答题叠放 */
+.sino-collage {
+  position: relative;
+  padding: 0 0 8% 8%;
+}
+.sino-collage .window { width: 100%; }
+.sino-collage .phone {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: clamp(112px, 24%, 180px);
+  transform: rotate(-2.4deg);
+  filter: drop-shadow(0 30px 60px rgba(20, 22, 40, 0.34));
+}
+
+/* 单张手机展示（字源） */
+.media-phone {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+.media-phone::before {
+  content: "";
+  position: absolute;
+  width: min(360px, 92%);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 40%, rgba(158, 42, 34, 0.14), rgba(158, 42, 34, 0) 64%);
+  pointer-events: none;
+}
+.media-phone .phone {
+  position: relative;
+  width: clamp(190px, 27vw, 250px);
+  transform: rotate(1.2deg);
+  filter: drop-shadow(0 30px 60px rgba(20, 22, 40, 0.3));
+}
+
 /* ---------- 答案版 ---------- */
 .answer-stage {
   display: grid;
@@ -1198,6 +1269,7 @@ ul, ol { padding: 0; list-style: none; }
 }
 body.type-yb .cta-inner { background: linear-gradient(118deg, #86301e 0%, #a2492e 55%, #bd6a45 100%); }
 body.type-bio .cta-inner { background: linear-gradient(118deg, #0d3d2c 0%, #1e5b45 55%, #3f8f6d 100%); }
+body.type-sino .cta-inner { background: linear-gradient(118deg, #142a23 0%, #2e5a4c 55%, #517f6c 100%); }
 .cta-inner::after {
   content: "";
   position: absolute;
@@ -1370,7 +1442,7 @@ body.type-bio .cta-inner { background: linear-gradient(118deg, #0d3d2c 0%, #1e5b
     .brand b { display: none; }
     .switcher a { padding: 6px 8px; font-size: 11.5px; }
     .nav .btn { padding: 0 8px; font-size: 11.5px; }
-    @media (max-width: 380px) { .nav .btn { display: none; } }
+    @media (max-width: 440px) { .nav .btn { display: none; } }
   }
   .hero-art .phone--float { display: none; }
   .hero-art--yb { min-height: 360px; }
@@ -1410,6 +1482,9 @@ body.type-bio .cta-inner { background: linear-gradient(118deg, #0d3d2c 0%, #1e5b
 
   .res-grid { grid-template-columns: 1fr; }
   .bank-grid { grid-template-columns: 1fr; }
+  .drill-grid .bank-card { flex-basis: 100%; max-width: 380px; }
+  .sino-collage { padding: 0; }
+  .sino-collage .phone { display: none; }
   .device-grid { grid-template-columns: 1fr; }
   .device-steps ol { grid-template-columns: 1fr; }
   .res-card .sheet-thumb { max-width: 420px; margin-inline: auto; }
@@ -1433,4 +1508,15 @@ body.type-bio .cta-inner { background: linear-gradient(118deg, #0d3d2c 0%, #1e5b
 @media (max-width: 420px) {
   .brand b { display: none; }
   .switcher a { padding: 6px 10px; }
+}
+
+/* 四个工具切换：减少中等宽度下的挤压 */
+@media (max-width: 900px) {
+  .nav-link { display: none; }
+}
+@media (max-width: 640px) {
+  .brand b { display: none; }
+}
+@media (max-width: 360px) {
+  .switcher a { padding: 6px 6px; font-size: 11px; }
 }
