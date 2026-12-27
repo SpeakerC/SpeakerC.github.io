@@ -4,7 +4,10 @@
 
 进入站点默认是「单词练习」，顶部导航条可以切到「刻度之间」「生物练习」和「文言精练」。
 
-- 单词练习（站点根目录）：<https://zzlltt.xyz/> → 应用在 <https://wordrill.zzlltt.xyz/>
+- 单词练习（站点根目录）：<https://zzlltt.xyz/> → 应用在 <https://wordrill.zzlltt.xyz/>；
+  网页版已到 v2.0.0-rc5，安卓 APK 在
+  <https://gitee.com/MTeaCase/worddrill/releases/tag/v2.0.0-rc5>，旧版入口
+  <https://wordrill.zzlltt.xyz/legacy/>
 - 刻度之间：<https://zzlltt.xyz/ybkc/> → 应用在 <https://ybkc.zzlltt.xyz/>
 - 生物练习：<https://zzlltt.xyz/bio/> → 应用在 <https://bio.zzlltt.xyz/>，安卓 APK 在
   <https://gitee.com/zzlltt1/bio-drill-release/releases/tag/1.0.0>
@@ -26,7 +29,7 @@
 ├── 404.html                 # 自定义 404（绝对路径，只在站点根目录生效）
 ├── assets/
 │   ├── css/site.css         # 全站样式（无衬线、整屏段落、响应式）
-│   ├── js/site.js           # 顶栏、入场、五种练法切换、灯箱、视差
+│   ├── js/site.js           # 顶栏、入场、模式切换、灯箱、视差
 │   ├── img/                 # 截图、样张、OG 图、favicon
 │   └── files/               # 可下载的示例 PDF
 ├── robots.txt
@@ -72,9 +75,10 @@ python -m http.server 8137
 
 - 截图来自四个工具的真实界面（桌面 1440 宽、手机 390 宽），更新界面后重新截一次，
   文件名保持不变就不用改 HTML：
-  - `wd-home.png`、`wd-home-mobile.png`：首页与手机首页
-  - `wd-mode-1..5.png`：五种练法（英译汉 / 汉译英 / 默写 / 听音 / 例句填词）
-  - `wd-report.png`、`wd-list.png`：学习报告、词表
+  - `wd2-home.png`、`wd2-home-mobile.png`：练习首页（桌面 1440、手机 780）
+  - `wd2-flashcard-front.png`、`wd2-flashcard-back.png`：闪卡正反面（手机 780）
+  - `wd2-feedback.png`、`wd2-review-mobile.png`：答题反馈（桌面 1440）与手机复习页
+  - `wd2-report.png`、`wd2-library.png`、`wd2-mine.png`：学习报告、词库、我的
   - `caliper-sheet-01.png`、`-005.png`、`-002.png`：三种分度的样张
   - `caliper-sheet-answer.png`：答案版样张
   - `bio-home.png`、`bio-home-mobile.png`：生物练习首页（桌面 1440、手机 390）
@@ -87,7 +91,8 @@ python -m http.server 8137
   [vernier-caliper](https://github.com/SpeakerC/vernier-caliper) 与
   [biodrill-web](https://github.com/SpeakerC/biodrill-web)（题库 JSON 在其
   `assets/assets/banks` 目录下）、
-  [SinoDrill](https://github.com/MTeaCase/SinoDrill)（数据包、Schema 与设计令牌都在仓库里）。
+  [SinoDrill](https://github.com/MTeaCase/SinoDrill)（数据包、Schema 与设计令牌都在仓库里）与
+  [worddrill-v2](https://github.com/MTeaCase/worddrill-v2)（安卓 2.0 源码）。
 
 ## 许可
 
